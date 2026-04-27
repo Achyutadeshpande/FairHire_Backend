@@ -1,0 +1,35 @@
+{
+  "model_type": "decision_tree",
+  "feature_cols": [
+    "Age",
+    "Gender",
+    "Education",
+    "JobRole",
+    "MonthlyIncome",
+    "YearsAtCompany",
+    "Department",
+    "MaritalStatus",
+    "DistanceFromHome",
+    "NumCompaniesWorked",
+    "TotalWorkingYears",
+    "TrainingTimesLastYear"
+  ],
+  "cat_cols": [
+    "Gender",
+    "JobRole",
+    "Department",
+    "MaritalStatus"
+  ],
+  "num_cols": [
+    "Age",
+    "Education",
+    "MonthlyIncome",
+    "YearsAtCompany",
+    "DistanceFromHome",
+    "NumCompaniesWorked",
+    "TotalWorkingYears",
+    "TrainingTimesLastYear"
+  ],
+  "bias_gap_gender": 0.0286,
+  "training_rows": 1176
+}
